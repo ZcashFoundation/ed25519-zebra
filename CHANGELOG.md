@@ -2,13 +2,14 @@
 
 Entries are listed in reverse chronological order.
 
-# Unreleased
+# 5.0.1
 
 * Fix the `pkcs8`/`pem` conversion paths: `SigningKey` now decodes the nested
   RFC 8410 private-key octet string, converting a `SigningKey` to
   `KeypairBytes` stores the seed rather than the clamped scalar, the public
   key attached to a `KeypairBytes` is compared as raw bytes, and malformed
-  DER input returns errors instead of panicking.
+  DER input returns errors instead of panicking. (#206, #210)
+* Bump `curve25519-dalek` from 5.0 to 5.1. (#212)
 
 # 5.0.0
 
